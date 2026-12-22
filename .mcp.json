@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brainerce": {
+      "type": "http",
+      "url": "https://mcp.brainerce.com/api/mcp/claude-full"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "brainerce-claude",
+  "description": "Run a Brainerce store from Claude.",
+  "owner": { "name": "Brainerce", "email": "info@brainerce.com" },
+  "plugins": [
+    {
+      "name": "brainerce-store-manager",
+      "source": "./",
+      "description": "Run your Brainerce store from Claude: products, stock, orders, customers, discounts, shipping, tax, content and reports.",
+      "version": "1.0.0",
+      "author": { "name": "Brainerce" }
+    }
+  ]
+}
