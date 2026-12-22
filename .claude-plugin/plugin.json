@@ -4,7 +4,7 @@
   "description": "Run your Brainerce store from Claude: products, stock, orders, fulfilment, customers, coupons, discounts, shipping, tax, content, campaigns and sales reports, each with its own tool and your own permissions.",
   "version": "1.0.0",
   "author": {
-    "name": "Brainerce Inc",
+    "name": "Brainerce",
     "email": "info@brainerce.com",
     "url": "https://brainerce.com"
   },
