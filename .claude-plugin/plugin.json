@@ -12,7 +12,7 @@
   "repository": "https://github.com/brainerce/claude-plugin",
   "license": "MIT",
   "keywords": ["brainerce", "ecommerce", "store", "merchant", "orders", "inventory", "discounts"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://brainerce.com/help/mcp",
   "supportUrl": "https://brainerce.com/support",
   "privacyPolicyUrl": "https://brainerce.com/privacy",
